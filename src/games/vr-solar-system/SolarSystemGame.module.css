@@ -1,0 +1,178 @@
+.shell {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  background:
+    radial-gradient(circle at 18% 16%, rgba(255, 171, 100, 0.14), transparent 22%),
+    radial-gradient(circle at 78% 18%, rgba(114, 170, 255, 0.12), transparent 26%),
+    linear-gradient(180deg, rgba(4, 10, 18, 0.72), rgba(1, 4, 9, 0.98));
+}
+
+.menuStack {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 24;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.65rem;
+  max-width: min(100% - 9rem, 520px);
+}
+
+.menuStack :global(.xr-controls) {
+  position: static;
+  max-width: 100%;
+  justify-content: flex-end;
+  top: auto;
+  right: auto;
+  left: auto;
+}
+
+.collapsed {
+  max-width: none;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.78rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(144, 212, 255, 0.24);
+  background: linear-gradient(180deg, rgba(9, 24, 37, 0.9), rgba(7, 18, 29, 0.78));
+  color: var(--text);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    background 0.18s ease;
+}
+
+.menuButton:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 171, 100, 0.42);
+  background: linear-gradient(180deg, rgba(14, 31, 47, 0.92), rgba(7, 18, 29, 0.82));
+}
+
+.coverSolarSystem {
+  background:
+    radial-gradient(circle at 32% 50%, rgba(255, 179, 92, 0.28), transparent 22%),
+    radial-gradient(circle at 72% 18%, rgba(97, 153, 255, 0.16), transparent 18%),
+    linear-gradient(180deg, #040913 0%, #07111d 100%);
+}
+
+.coverSolarSun,
+.coverSolarOrbit,
+.coverSolarPlanet {
+  position: absolute;
+}
+
+.coverSolarSun {
+  left: 18%;
+  top: 50%;
+  width: 4.4rem;
+  height: 4.4rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, #ffe3a6 0%, #ffab46 42%, #c45310 100%);
+  box-shadow:
+    0 0 24px rgba(255, 171, 100, 0.46),
+    0 0 60px rgba(255, 133, 25, 0.2);
+  transform: translate(-50%, -50%);
+}
+
+.coverSolarOrbit {
+  left: 18%;
+  top: 50%;
+  border: 1px solid rgba(141, 197, 255, 0.18);
+  border-radius: 999px;
+  transform: translate(-50%, -50%);
+}
+
+.coverSolarOrbitA {
+  width: 9rem;
+  height: 9rem;
+}
+
+.coverSolarOrbitB {
+  width: 14rem;
+  height: 14rem;
+}
+
+.coverSolarOrbitC {
+  width: 18rem;
+  height: 18rem;
+  border-color: rgba(141, 197, 255, 0.12);
+}
+
+.coverSolarPlanet {
+  border-radius: 999px;
+}
+
+.coverSolarEarth {
+  left: 38%;
+  top: 34%;
+  width: 1.7rem;
+  height: 1.7rem;
+  background: radial-gradient(circle at 30% 30%, #8ce8ff, #2b76b9 58%, #17385d 100%);
+}
+
+.coverSolarJupiter {
+  right: 18%;
+  top: 44%;
+  width: 3.6rem;
+  height: 3.6rem;
+  background:
+    linear-gradient(
+      180deg,
+      #f1d2b3 0%,
+      #c68b61 24%,
+      #8d563f 38%,
+      #e4bb93 56%,
+      #b6724f 72%,
+      #f3d5b8 100%
+    );
+  box-shadow: 0 0 24px rgba(243, 176, 136, 0.18);
+}
+
+.coverSolarSaturn {
+  right: 33%;
+  bottom: 18%;
+  width: 2.8rem;
+  height: 2.8rem;
+  background: radial-gradient(circle, #eed39c, #ad8a57 70%, #71552e 100%);
+}
+
+.coverSolarSaturn span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 5.2rem;
+  height: 1rem;
+  border: 2px solid rgba(234, 216, 170, 0.72);
+  border-radius: 999px;
+  transform: translate(-50%, -50%) rotate(-16deg);
+}
+
+.coverSolarNeptune {
+  right: 9%;
+  top: 16%;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: radial-gradient(circle, #7bc0ff, #284ba7 66%, #162658 100%);
+}
+
+@media (max-width: 760px) {
+  .menuStack {
+    top: 4.8rem;
+    left: 0.85rem;
+    right: 0.85rem;
+    max-width: none;
+    align-items: flex-start;
+  }
+
+  .menuStack :global(.xr-controls) {
+    justify-content: flex-start;
+  }
+}
